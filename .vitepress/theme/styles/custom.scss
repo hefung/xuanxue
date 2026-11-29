@@ -1,0 +1,76 @@
+:root {
+   /* light theme is a bit different */
+    --vp-c-brand-1: var(--vp-c-green-1);
+    --vp-c-brand-2: var(--vp-c-green-2);
+    --vp-c-brand-3: var(--vp-c-green-3);
+    --vp-c-brand-soft: var(--vp-c-green-soft);
+    --c-text-dark-1: rgba(217, 230, 235, 1);
+    --c-text-light-1: rgba(44, 62, 80, 1);
+    --c-yellow-1: rgba(255, 216, 89, 1);
+    --c-yellow-2: rgba(247, 211, 54, 1);
+    --c-yellow-3: rgba(222, 201, 110, 1);
+    --c-yellow-soft-1: rgba(236, 183, 50, 1);
+    --c-yellow-soft-2: rgba(201, 149, 19, 0.3);
+    --c-white-dark: rgba(248, 248, 248, 1);
+    --c-black-darker: rgba(13, 18, 27, 1);
+    --c-black: rgba(17, 24, 39, 1);
+    --c-green-1: rgba(61, 214, 140, 1);
+    --c-green-2: rgba(48, 164, 108, 1);
+    --c-green-3: rgba(41, 132, 89, 1);
+    --c-green-soft: rgba(16, 185, 129, 0.16);
+    --c-bg-accent: var(--c-white-dark);
+
+    --vp-home-hero-name-color: transparent;
+    --vp-home-hero-name-background: -webkit-linear-gradient(225deg, var(--c-yellow-2) 30%, var(--c-green-1));
+    --vp-home-hero-image-background-image: -webkit-linear-gradient(45deg, var(--c-yellow-2) 65%, var(--c-green-1) 30%);
+    --vp-home-hero-image-filter: blur(40px);
+
+    --vp-button-brand-border: var(--c-yellow-1);
+    --vp-button-brand-text: var(--c-black);
+    --vp-button-brand-bg: var(--c-yellow-1);
+    --vp-button-brand-hover-border: var(--c-yellow-2);
+    --vp-button-brand-hover-text: var(--c-black-darker);
+    --vp-button-brand-hover-bg: var(--c-yellow-2);
+    --vp-button-brand-active-border: var(--c-yellow-soft-1);
+    --vp-button-brand-active-text: var(--c-black-darker);
+    --vp-button-brand-active-bg: var(--vp-button-brand-bg);
+    --vp-button-sponsor-border: var(--vp-c-sponsor);
+    --vp-button-sponsor-text: var(--c-white-dark);
+    --vp-button-sponsor-bg: var(--vp-c-sponsor);
+    --vp-button-sponsor-hover-border: var(--vp-c-sponsor);
+    --vp-button-sponsor-hover-text: var(--c-white-dark);
+    --vp-button-sponsor-hover-bg: var(--vp-c-sponsor);
+    --vp-button-sponsor-active-border: var(--vp-c-sponsor);
+    --vp-button-sponsor-active-text: var(--c-black-dark);
+    --vp-button-sponsor-active-bg: var(--vp-c-sponsor);
+    --vp-c-brand-text: var(--c-text-light-1);
+   
+}
+
+html.dark:root {
+    --vp-home-hero-name-background: -webkit-linear-gradient(45deg, var(--c-yellow-2) 30%, var(--c-green-1));
+    --vp-c-brand-1: var(--c-yellow-1);
+    --vp-c-brand-2: var(--c-yellow-2);
+    --vp-c-brand-3: var(--c-yellow-3);
+    --vp-c-brand-soft: var(--c-yellow-soft-2);
+    --vp-c-text-1: var(--c-text-dark-1);
+    --vp-c-brand-text: var(--c-text-light-1);
+    --c-bg-accent: var(--vp-c-bg-soft);
+    --vp-c-bg: var(--c-black);
+    --vp-c-bg-soft: rgba(22, 31, 50, 1);
+    --vp-c-bg-alt: rgba(13, 18, 27, 1);
+    --vp-c-bg-elv: var(--vp-c-bg-soft);
+}
+
+
+@media (min-width: 640px) {
+    :root {
+        --vp-home-hero-image-filter: blur(56px);
+    }
+}
+
+@media (min-width: 960px) {
+    :root {
+        --vp-home-hero-image-filter: blur(72px);
+    }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "xuanxue",
+  "description": "Docs for VIPTV",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vitepress dev",
+    "build": "vitepress build"
+  },
+  "devDependencies": {
+    "@mdit/plugin-footnote": "^0.16.8",
+    "prettier": "3.5.0",
+    "sass-embedded": "^1.86.0",
+    "vitepress": "1.6.3"
+  },
+  "dependencies": {
+    "canvas-confetti": "^1.9.3",
+    "vitepress-plugin-image-viewer": "^1.1.6",
+    "vue": "^3.5.13"
+  }
+}

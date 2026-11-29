@@ -1,0 +1,6 @@
+# Node.js模块
+node_modules/
+
+# Vitepress生成的文件
+.vitepress/dist
+.vitepress/cache
