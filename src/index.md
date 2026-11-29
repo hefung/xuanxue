@@ -13,7 +13,7 @@ hero:
 
     - theme: alt
       text: 了解更多
-      link: /更多/道德经  
+      link: /更多/道德经/道德经-通行 
 
 features:
   - icon: ⛰️
