@@ -4,7 +4,7 @@ import { nav, sidebar, head, socialLinks } from './configs'
 export default defineConfig({
   // 站点名称
   title: '玄学五术',
-  titleTemplate:'玄学五术 - 山、医、命、相、卜',
+  titleTemplate: '玄学五术 - 山、医、命、相、卜',
 
   // 站点语言
   lang: 'zh-CN',
@@ -45,6 +45,15 @@ export default defineConfig({
   cleanUrls: true,
 
   vite: {
+    build: {
+      chunkSizeWarningLimit: 2000 ,// 单位 KB，调高阈值
+      rollupOptions: {
+        onwarn(warning, warn) {
+          if (warning.message.includes('Some chunks are larger than')) return
+          warn(warning)
+        }
+      }
+    },
     css: {
       preprocessorOptions: {
         scss: {
@@ -58,7 +67,7 @@ export default defineConfig({
   // 主题配置
   themeConfig: {
     // logo
-    logo: { src: '/logo.png', width: 24, height: 24 },  
+    logo: { src: '/logo.png', width: 24, height: 24 },
 
     // 目录设置
     outline: 'deep', // 索引级别
@@ -91,7 +100,7 @@ export default defineConfig({
     // 底部信息
     footer: {
       message: 'Released Under The MIT License.',
-      copyright:`Copyright © 2019 - ${new Date().getFullYear()} <a href="https://github.com/hefung" target="_blank">Hefung</a> . All Rights Reserved.`
+      copyright: `Copyright © 2019 - ${new Date().getFullYear()} <a href="https://github.com/hefung" target="_blank">Hefung</a> . All Rights Reserved.`
     }
   }
 })

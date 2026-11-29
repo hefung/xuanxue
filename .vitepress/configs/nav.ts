@@ -10,5 +10,5 @@ export const nav: DefaultTheme.Config['nav'] = [
   { text: '相', link: '相/冰鉴', activeMatch: '^/相/' },
   { text: '卜', link: '卜/毕法赋', activeMatch: '^/卜/' },
   { text: '灵', link: '灵/宠物篇', activeMatch: '^/灵/' },
-  { text: '更多', link: '更多/道德经', activeMatch: '^/更多/' }
+  { text: '更多', link: '更多/道德经/道德经-通行', activeMatch: '^/更多/道德经' }
 ]
