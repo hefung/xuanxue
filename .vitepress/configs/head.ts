@@ -2,7 +2,9 @@ import type { HeadConfig } from 'vitepress'
 
 export const head: HeadConfig[] = [
   // 设置图标
-  ['link', { rel: 'icon', href: './favicon.ico' }],
+  ['link', { rel: 'icon', type: 'image/png', href: '/logo.png', sizes: '96x96' }],
+  ['link', { rel: 'icon', type: 'image/svg+xml', href: '/logo.svg' }],
+  ['link', { rel: 'shortcut icon', href: './favicon.ico' }],
   ['meta', { name: 'msapplication-TileColor', content: '#da532c' }],
   ['meta', { name: 'theme-color', content: '#5f67ee' }],
   ['meta', { name: 'author', content: 'viptv-work' }],
