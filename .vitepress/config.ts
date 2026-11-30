@@ -67,7 +67,7 @@ export default defineConfig({
   // 主题配置
   themeConfig: {
     // logo
-    logo: { src: '/logo.png', width: 24, height: 24 },
+    logo: { src: '/logo.svg', width: 24, height: 24 },
 
     // 目录设置
     outline: 'deep', // 索引级别

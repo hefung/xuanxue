@@ -5,7 +5,7 @@ title: 首页
 hero:
   name: 智慧宝典
   text: 山医命相卜
-  tagline: 中华传统五术书籍传世经典著作
+  tagline: 中华道家五术传世经典著作
   actions:
     - theme: brand
       text: 立即开始
