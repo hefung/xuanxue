@@ -517,7 +517,7 @@ export function Side_Jd() {
         {
           text: '道德经',
           base: '/更多/道德经/',
-          collapsed: true,
+          collapsed: false,
           items: [
             { text: '《道德经》通行本', link: '道德经-通行' },
             { text: '《道德经》帛书版', link: '道德经-帛书' },
@@ -627,6 +627,17 @@ export function Side_Jd() {
             { text: '五经 - 《礼记》', link: '礼记' },
             { text: '五经 - 《易经》', link: '易经' },
             { text: '五经 - 《春秋》', link: '春秋' },
+          ]
+        },
+        {
+          text: '四大名著',
+          base: '/更多/四大名著/',
+          collapsed: true,
+          items: [
+            { text: '三国演义', link: '三国演义' },
+            { text: '红楼梦', link: '红楼梦' },
+            { text: '西游记', link: '西游记' },
+            { text: '水浒传', link: '水浒传' },
           ]
         },
         {
