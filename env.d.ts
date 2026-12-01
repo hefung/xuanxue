@@ -6,6 +6,8 @@ declare module "*.vue" {
   export default component;
 }
 
+declare module 'canvas-confetti'
+
 declare module '@vue/theme/config' {
   import { UserConfig } from 'vitepress'
   const config: () => Promise<UserConfig>

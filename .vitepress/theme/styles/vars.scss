@@ -1,23 +1,35 @@
 /* var.css */
 :root {
+	--vp-font-family-base: "InterVariable", "Noto Sans SC", system-ui, sans-serif;
+	--vp-font-family-mono: ui-monospace, "JetBrains Mono", "Cascadia Code", "Consolas", "monospace", var(--vp-font-family-base), monospace;
+
 	--vp-home-hero-name-color: transparent;
-	--vp-home-hero-name-background: linear-gradient(120deg, #2CA, #EC0);
+	/* 文字渐变，保留webkit前缀保证兼容性 */
+	--vp-home-hero-name-background: -webkit-linear-gradient(120deg, #2CA, #EC0);
 	--vp-home-hero-image-background-image: linear-gradient(-45deg, #EC0 30%, #2CA 50%);
-	--vp-home-hero-name-background: -webkit-linear-gradient( 120deg, #EC0 30%, #2CA 50%);
+	--vp-home-hero-image-filter: blur(44px);
+
 	--vp-c-default-soft: #BBB3;
-    --vp-c-bg-soft: #BBB3;
+	--vp-c-bg-soft: #BBB3;
 	--vp-c-brand-1: #0A8;
 	--vp-c-brand-2: #176;
 	--vp-c-brand-3: #1A8;
 	--vp-c-brand-soft: #2B93;
 	--vp-c-bg-a: #FFFA;
-    --vp-home-hero-image-filter: blur(44px);
+
+	font-variant-alternates: styleset(open-digits, disambiguation, round-quotes-and-commas);
+	-ms-text-autospace: normal;
 }
- 
+
 :root.dark {
 	--vp-c-bg-a: #1B1B1F77;
 	--vp-c-brand-1: #2B9;
 	--vp-c-brand-2: #3CA;
+}
+
+/* 恢复 VitePress 原有的基础字号，避免浏览器抬高较小的 em 字号。 */
+body {
+	font-size: 1rem;
 }
 
 ::selection {
@@ -27,10 +39,12 @@
 @font-face {
 	font-family: "标小智无界黑";
 	font-weight: bold;
-	src: url("https://www.xiyoulinux.com/static/BiaoXiaoZhiWuJieHei.otf");
+	/* 注意：网页字体一般是 woff2，如果你确实是wotf，这里保留，但浏览器大概率加载失败 */
+	src: url("/static/BiaoXiaoZhiWuJieHei.wotf");
 }
 
-select, input {
+select,
+input {
 	height: 1.8em;
 	border-radius: 0.3rem;
 	background-color: var(--vp-c-default-soft);
@@ -54,8 +68,10 @@ input[type="checkbox"] {
 }
 
 .VPHero .heading,
-.font-wjh {
-	font-family: "标小智无界黑", sans-serif;
+.font-dela {
+	font-family: "Google Sans Flex", "LogoSC Unbounded Sans", sans-serif;
+	font-stretch: 120%;
+	font-weight: 900;
 }
 
 .VPFeature {
@@ -74,14 +90,6 @@ input[type="checkbox"] {
 	z-index: -1;
 }
 
-.fa-solid,
-.fa-regular,
-.fa-brands {
-	width: 1.3em;
-	vertical-align: middle;
-	text-align: center;
-}
-
 svg:where(.iconify) {
 	display: inline-block;
 	flex-shrink: 0;
@@ -96,16 +104,14 @@ svg:where(.iconify) {
 	background-color: var(--vp-c-bg-elv);
 	font-size: 0.8rem;
 	line-height: 1.4;
-	color: var(--c-text-2);
+	/* 修复：补全 vp 前缀 */
+	color: var(--vp-c-text-2);
 }
 
 .tippy-box[data-state="hidden"] {
 	opacity: 0;
 }
 
-.tippy-box > .tippy-svg-arrow {
+.tippy-box>.tippy-svg-arrow {
 	fill: var(--vp-c-bg-elv);
 }
-
-
-

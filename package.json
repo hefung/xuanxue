@@ -9,6 +9,7 @@
   },
   "devDependencies": {
     "@mdit/plugin-footnote": "^0.16.8",
+    "@types/canvas-confetti": "^1.9.0",
     "prettier": "3.5.0",
     "sass-embedded": "^1.86.0",
     "vitepress": "1.6.3"
