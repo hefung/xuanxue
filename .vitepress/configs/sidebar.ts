@@ -107,14 +107,6 @@ export function Side_Yi() {
           ]
         },
         { text: '类证治裁', link: '类证治裁' },
-        {
-          text: '灵枢',
-          collapsed: true,
-          items: [
-            { text: '灵枢(上)', link: '灵枢(上)' },
-            { text: '灵枢(下)', link: '灵枢(下)' }
-          ]
-        },
         { text: '颅囟经', link: '颅囟经' },
         { text: '脉经', link: '脉经' },
         { text: '难经', link: '难经' },
@@ -514,10 +506,19 @@ export function Side_Jd() {
       // collapsed: true,
       base: '/更多/',
       items: [
+        { text: '了凡四训', link: '了凡四训' },
+        { text: '周易六十四卦', link: '周易六十四卦' },
+        { text: '太上清静经', link: '太上清静经' },
+        { text: '道教八大神咒', link: '道教八大神咒' },
+        { text: '淮南子', link: '淮南子' },
+        { text: '黄庭内景经', link: '黄庭内景经' },
+        { text: '黄庭外景经', link: '黄庭外景经' },
+        { text: '太上皇庭中景经', link: '太上皇庭中景经' },
+        { text: '下清宫', link: '下清宫' },
         {
           text: '道德经',
           base: '/更多/道德经/',
-          collapsed: false,
+          collapsed: true,
           items: [
             { text: '《道德经》通行本', link: '道德经-通行' },
             { text: '《道德经》帛书版', link: '道德经-帛书' },
@@ -641,7 +642,7 @@ export function Side_Jd() {
           ]
         },
         {
-          text: '蒙学',
+          text: '蒙学读物',
           collapsed: true,
           base: '/更多/蒙学/',
           items: [
@@ -661,17 +662,7 @@ export function Side_Jd() {
             { text: '增广贤文', link: '增广贤文' },
             { text: '朱子家训', link: '朱子家训' },
           ]
-        },
-        { text: '了凡四训', link: '了凡四训' },
-        { text: '周易六十四卦', link: '周易六十四卦' },
-        { text: '三字经', link: '三字经' },
-        { text: '太上清静经', link: '太上清静经' },
-        { text: '道教八大神咒', link: '道教八大神咒' },
-        { text: '淮南子', link: '淮南子' },
-        { text: '黄庭内景经', link: '黄庭内景经' },
-        { text: '黄庭外景经', link: '黄庭外景经' },
-        { text: '太上皇庭中景经', link: '太上皇庭中景经' },
-        { text: '下清宫', link: '下清宫' }
+        }
       ]
     }
   ]

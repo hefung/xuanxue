@@ -13,7 +13,7 @@ hero:
 
     - theme: alt
       text: 了解更多
-      link: /更多/道德经/道德经-通行 
+      link: /更多/了凡四训 
 
 features:
   - icon: <i class="fa-solid fa-mountain-sun"></i>
